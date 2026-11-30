@@ -43,3 +43,16 @@ Please cite Caffe in your publications if it helps your research:
       Title = {Caffe: Convolutional Architecture for Fast Feature Embedding},
       Year = {2014}
     }
+
+
+---
+
+## 保存说明（tanbopiao 保存线收编）
+
+> 本仓库为 tanbopiao 保存线收编仓（2026-12-01 落位），用于架构研究与深读，文章发布于 huodouai.com 生态社区（agentcontent 频道）；不用于对外服务分发。
+
+- 上游：BVLC/caffe（未归档，实质停更，末次提交 2024-07）
+- 许可：BSD-2-Clause（归外，可按许可对外服务）
+- 保存定位：经典深度学习框架的保存样本：C++ 核心＋Python/MATLAB 接口、层注册与网络定义协议（protobuf）的完整工程化实现，深度学习框架演化的奠基样本
+- 保存价值：框架分层与层注册机制的工程参照；C++/Python 混合架构与模型序列化协议的历史范本
+- 利用方案：深读（层注册与 net 定义协议）；框架演化对比素材；考题待提炼
